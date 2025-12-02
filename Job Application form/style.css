@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(141, 151, 159);
+}
+.main{
+    width: 90%;
+    
+    max-width: 600px;
+    background-color: rgb(255, 255, 255);
+    margin: 0 auto;
+   box-shadow:4px 3px 5px rgba(1, 1,1, 0.1);
+   border-radius: 5px;
+}
+.head{
+    margin-top: 50px;
+}
+ .head h1{
+        color: black;
+        font-size: 45px;
+        font-weight: bold;
+        text-align: center;
+    }
+    .head sub{
+            color: rgb(50, 50, 113);
+            font-size: 25px;
+        }
+.form{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px, 1fr));
+    grid-gap: 20px;
+    padding: 10px;
+    margin-top: 20px;
+}
+.formc{
+    display: flex;
+    flex-direction: column;
+}
+label{
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+input ,select ,textarea{
+    padding: 6px 10px;
+    border: 1px solid grey;
+    border-radius: 4px;
+    font-size: 15px;
+}
+input:focus{
+    outline-color: rgb(161, 5, 5);
+}
+.but{
+    display: flex;
+    justify-content: end;
+      margin-top: 20px;
+      margin-bottom: 15px;
+}
+.sub{
+    background-color: red;
+    margin: 10px 10px;
+    border: transparent solid 1px;
+    padding: 5px 10px;
+    color: aliceblue;
+    border-radius: 8px;
+    transition: 0.3s ease-in;
+}
+.sub:hover{
+    background-color: aliceblue;
+    border: 2px solid red;
+    color: black;
+    transition: 0.3s ease-in-out;
+    cursor: pointer;
+}
+.address{
+    grid-column: 1/ span 2 ;
+}
+.address textarea{
+    width: 100%;
+}
+ @media (max-width:490px){
+    .address{
+    grid-column: 1/ span 1;
+}
+ }
